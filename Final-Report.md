@@ -66,7 +66,7 @@ pgRouting has a vast collection of stable functions(probably made by previous GS
 
 
 ### Let's see some examples
-The detailed explanation for storing audio/video data values and SOS data values can be obtained by following the link.
+To be edited. Here I will give the snapshots of various functions.
 
 
 ### Link to project's OSGeo wiki: 
@@ -78,5 +78,5 @@ All the changes made by me during GSoC 2017 can be followed through the below li
 [Commit history](https://github.com/AasheeshT/pgRoutingLayer/commits/master)
 
 ### What's left?
-* The audio/video data files and SOS data values, which are stored in tables, should be exported back to the MapMint. The exported values can be published on the map and analysed.
+* Intentionally left blank. Will update today
 
