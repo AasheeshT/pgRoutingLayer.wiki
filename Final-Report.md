@@ -75,7 +75,7 @@ The detailed explanation for storing audio/video data values and SOS data values
 
 ### Link to commit history
 All the changes made by me during GSoC 2017 can be followed through the below link, which directs to commit history.
-[Commit history](https://github.com/omshinde/MapMint4ME/commits/gsoc-2017-camera)
+[Commit history](https://github.com/AasheeshT/pgRoutingLayer/commits/master)
 
 ### What's left?
 * The audio/video data files and SOS data values, which are stored in tables, should be exported back to the MapMint. The exported values can be published on the map and analysed.
