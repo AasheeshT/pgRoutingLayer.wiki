@@ -63,7 +63,7 @@ The final status of plugin is that it works in QGIS 3.0  There are some funtions
 ![screen shot 2018-08-13 at 6 42 32 am](https://user-images.githubusercontent.com/6928365/44008728-2b37c35a-9ec4-11e8-9408-6d0abb9af597.png)
 
 ### Future opportunities:
-pgRouting has a vast collection of stable functions(probably made by previous GSoC students). These functions need to be present in pgRoutingLayer plugin so that QGIS users can be benefitted. For this we need to add more functionality to the plugin.
+pgRouting has a vast collection of stable functions(probably made by previous GSoC students). These functions need to be present in pgRoutingLayer plugin so that QGIS users can be benefitted. For this we need to add more functionality to the plugin. This is a task on it's own so it may be a potential topic for GSoC 2019.
 
 
 ### Let's see some examples
