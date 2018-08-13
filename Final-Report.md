@@ -82,5 +82,7 @@ All the changes made by me during GSoC 2018 can be followed through the below li
 [Commit history](https://github.com/AasheeshT/pgRoutingLayer/commits/master)
 
 ### What's left?
-* Intentionally left blank. Will update today
+* Tsp function gives the output but it is not rendering.
+* Ksp function needs improvement.
+* Trsp works fine but they are complex to use and tooltips are not well written.
 
