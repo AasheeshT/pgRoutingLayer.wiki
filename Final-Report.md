@@ -69,7 +69,9 @@ pgRouting has a vast collection of stable functions(probably made by previous GS
 The detailed explanation for storing audio/video data values and SOS data values can be obtained by following the link.
 
 
-### Link to project's OSGeo wiki: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME)
+### Link to project's OSGeo wiki: 
+[Wiki](https://github.com/pgRouting/pgrouting/wiki/GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support)
+
 
 ### Link to commit history
 All the changes made by me during GSoC 2017 can be followed through the below link, which directs to commit history.
