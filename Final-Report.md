@@ -31,6 +31,8 @@ A python plugin for QGIS must have the following files:
 
 **pgRoutinLayer.py** : It contains the python code that actually defines the functionality of the plugin. The pgRoutingLayer plugin breaks the large code of main.py into modules that are manageable and easy to understand . Below diagrams introduces the names of files and their dependency.
 
+![screen shot 2018-08-13 at 2 09 49 am](https://user-images.githubusercontent.com/6928365/44008376-b22d1814-9ec0-11e8-8d2d-80511eab8517.png)
+
 ### pgRoutingLayer before GSoC 2018:
 
 In 2018 QGIS released QGIS 3.0  which introduced an API break for existing plugins including pgRoutinLayer.The key changes in QGIS 3.0 are as follows:
