@@ -1,7 +1,7 @@
 # Make pgRoutingLayer plugin compatible with the new version of QGIS and add GUI support for proposed functions.
 
 <p align="left">
-<img src="https://github.com/omshinde/MapMint4ME/blob/gsoc-2017-camera/examples/images/MapMInt4ME_logo.jpg" width="50" height="50">
+<img src="https://user-images.githubusercontent.com/6928365/44008638-4ab69d74-9ec3-11e8-9ee7-f6a45a0b361f.png" width="50" height="50">
 </p>
 
 ## Google Summer of Code 2018
