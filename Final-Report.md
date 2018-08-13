@@ -73,8 +73,8 @@ To be edited. Here I will give the snapshots of various functions.
 [Wiki](https://github.com/pgRouting/pgrouting/wiki/GSOC--2018-Making-pgRoutingLayer-plugin-compatible-with-QGIS-3-and-adding-additional-GUI-support)
 
 ### Link to project code: 
-* [QGIS 3.0 compatible code](https://github.com/pgRouting/pgRoutingLayer/tree/gsoc/python3)
-* [Added Functionality code](https://github.com/pgRouting/pgRoutingLayer/tree/python3)
+* [pgRoutingLayer compatible with QGIS 3.0](https://github.com/pgRouting/pgRoutingLayer/tree/gsoc/python3)
+* [pgRoutingLayer with Added Functionality](https://github.com/pgRouting/pgRoutingLayer/tree/python3)
 
 ### Link to commit history
 All the changes made by me during GSoC 2018 can be followed through the below link, which directs to commit history.
