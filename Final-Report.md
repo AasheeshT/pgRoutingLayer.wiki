@@ -74,7 +74,7 @@ To be edited. Here I will give the snapshots of various functions.
 
 
 ### Link to commit history
-All the changes made by me during GSoC 2017 can be followed through the below link, which directs to commit history.
+All the changes made by me during GSoC 2018 can be followed through the below link, which directs to commit history.
 [Commit history](https://github.com/AasheeshT/pgRoutingLayer/commits/master)
 
 ### What's left?
