@@ -57,8 +57,9 @@ As can be seen above there were 4 major issues which needed to be addressed in o
 The above 4 steps were refined again and again until the code worked. 
 
 The second part of the project involved making the plugin ready for the next major release of pgRouting. First removed all the functions which are going to be deprecated. Next task was to make changes in the plugin to accept new parameters for the upcoming functions. So GUI changes were made. Now code was written for new functions which involved sql queries and drawing the output. Due to time constraints only 2 functions could be coded. These functions were unstable so I merged the code into a new branch.
-The final status of plugin is that it works in QGIS 3.0 . But it is not stable. More changes are needed. 
-### Status of Plugin
+Finally documentation for the code and unit test for some files has been written.
+The final status of plugin is that it works in QGIS 3.0 .There are some funtions like pgr_Ksp which needs improvement. 
+### Final Status of Plugin
 ![screen shot 2018-08-13 at 6 42 32 am](https://user-images.githubusercontent.com/6928365/44008728-2b37c35a-9ec4-11e8-9408-6d0abb9af597.png)
 
 ### Future opportunities:
