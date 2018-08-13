@@ -66,7 +66,7 @@ pgRouting has a vast collection of stable functions(probably made by previous GS
 
 
 ### Let's see some examples
-To be edited. Here I will give the snapshots of various functions.
+[Link to presentation](https://docs.google.com/presentation/d/e/2PACX-1vTwGCBLKHqpOEZHqof39exASnhEccR6zUtOE9Swi0ZZ6MazBPNMQT0Wpiuh6U5W603erwzYoAsZwfai/pub?start=false&loop=false&delayms=3000)
 
 
 ### Link to project's OSGeo wiki: 
