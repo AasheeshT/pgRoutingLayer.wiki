@@ -42,6 +42,8 @@ In 2018 QGIS released QGIS 3.0  which introduced an API break for existing plugi
 * QGIS API is improved , many classes have been deprecated or renamed.
 
 The above changes have implications that the pgRoutingLayer plugin is no longer compatible with QGIS 3.0 . The aim of this project was to make the pgRoutingLayer plugin compatible with the new version of QGIS. Another objective was to add functionalities for the proposed functions which are to be released with the next mayor release.
+### Status of plugin in QGIS 3.0
+![screen shot 2018-08-13 at 6 24 17 am](https://user-images.githubusercontent.com/6928365/44008466-9ce2866e-9ec1-11e8-8426-81be232063af.png)
 
 
 ### Changes through this project:
