@@ -67,7 +67,7 @@ pgRouting has a vast collection of stable functions(probably made by previous GS
 
 ### Let's see some examples
 The detailed explanation for storing audio/video data values and SOS data values can be obtained by following the link.
-[Examples of Audio/Video and SOS input support](https://github.com/omshinde/MapMint4ME/tree/gsoc-2017-camera/examples#examples-of-audiovideo-and-sos-input-support)
+
 
 ### Link to project's OSGeo wiki: [Wiki](https://wiki.osgeo.org/wiki/GSoC_17:_Add_Audio,_Video_and_SOS_input_support_in_MapMint4ME)
 
